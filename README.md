@@ -76,7 +76,7 @@ Jest · Mocha · Chai · Cypress · Git / GitHub / GitLab · Jira · Agile (Scru
 * Led Full-Stack Development Teams: I have successfully led cross-functional teams to build complex, end-to-end solutions with a focus on scalability, performance, and maintainability.
 * Designed Complex API Architectures: I’ve architected and built RESTful APIs, ensuring seamless integration with both internal systems and third-party services.
 * AWS Architecture: I have extensive experience in architecting cloud-native applications on AWS, leveraging serverless technologies for improved scalability and cost-efficiency.
-* Payment Gateway Integrations: Integrated various payment systems such as PayPal, Amazon Pay, and Orbital to ensure secure and efficient transactions for clients.
+* Payment Gateway Integrations: Integrated various payment systems such as PayPal, Amazon Pay, Orbital, Apple Pay, and Razorpay to ensure secure and efficient transactions for clients.
 * Open-Source Contributor: Actively contribute to the open-source community, creating and maintaining repositories that add value to developers worldwide.
 
 ### 💡 What I Do Best
